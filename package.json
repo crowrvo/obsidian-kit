@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-kit",
+  "version": "0.1.0",
+  "description": "Helpers compartilhados pelos plugins Obsidian (datas, notas, gráficos SVG, UI).",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint src"
+  },
+  "peerDependencies": {
+    "obsidian": "*"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "globals": "^16.0.0"
+  }
+}
